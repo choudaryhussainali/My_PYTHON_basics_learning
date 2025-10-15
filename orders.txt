@@ -1,0 +1,125 @@
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-01 07:46:56
+---------------------------------------
+Soup x 1 = Rs 250
+Fries x 3 = Rs 600
+Pizza x 1 = Rs 2000
+---------------------------------------
+Total Bill: Rs 2850
+Discount Applied (10%): Rs 285.0
+Final Amount: Rs 2565.0
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-01 07:47:26
+---------------------------------------
+Soup x 1 = Rs 250
+Fries x 3 = Rs 600
+Pizza x 1 = Rs 2000
+Coke x 5 = Rs 750
+---------------------------------------
+Total Bill: Rs 3600
+Discount Applied (10%): Rs 360.0
+Final Amount: Rs 3240.0
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 16:35:55
+---------------------------------------
+Soup x 1 = Rs 250
+---------------------------------------
+Total Bill: Rs 250
+Final Amount: Rs 250
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 16:36:33
+---------------------------------------
+Soup x 1 = Rs 250
+---------------------------------------
+Total Bill: Rs 250
+Final Amount: Rs 250
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 16:36:40
+---------------------------------------
+Soup x 1 = Rs 250
+---------------------------------------
+Total Bill: Rs 250
+Final Amount: Rs 250
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 16:37:05
+---------------------------------------
+Soup x 1 = Rs 250
+Fries x 2 = Rs 400
+---------------------------------------
+Total Bill: Rs 650
+Final Amount: Rs 650
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 16:37:17
+---------------------------------------
+Soup x 1 = Rs 250
+Fries x 2 = Rs 400
+Fresh Juice x 5 = Rs 1250
+---------------------------------------
+Total Bill: Rs 1900
+Discount Applied (10%): Rs 190.0
+Final Amount: Rs 1710.0
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 21:15:08
+---------------------------------------
+Coke x 1 = Rs 150
+Ice Cream x 1 = Rs 300
+---------------------------------------
+Total Bill: Rs 450
+No discount applied.
+Final Amount: Rs 450
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 21:19:09
+---------------------------------------
+Burger x 1 = Rs 400
+Fries x 1 = Rs 200
+Spring Rolls x 1 = Rs 350
+Pizza x 1 = Rs 2000
+Soup x 1 = Rs 250
+---------------------------------------
+Total Bill: Rs 3200
+Discount Applied (10%): Rs 320.0
+Final Amount: Rs 2880.0
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 21:22:32
+---------------------------------------
+Fries x 1 = Rs 200
+Spring Rolls x 1 = Rs 350
+Pizza x 1 = Rs 2000
+Burger x 1 = Rs 400
+Soup x 1 = Rs 250
+---------------------------------------
+Total Bill: Rs 3200
+Discount Applied (10%): Rs 320.0
+Final Amount: Rs 2880.0
+======== THANK YOU, VISIT AGAIN ========
+
+======= APNA RESTAURANT INVOICE =======
+Date & Time: 2025-09-27 21:22:46
+---------------------------------------
+Fries x 1 = Rs 200
+Spring Rolls x 1 = Rs 350
+Soup x 1 = Rs 250
+---------------------------------------
+Total Bill: Rs 800
+No discount applied.
+Final Amount: Rs 800
+======== THANK YOU, VISIT AGAIN ========
+
